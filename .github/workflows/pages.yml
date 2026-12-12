@@ -35,3 +35,5 @@ jobs:
         uses: actions/deploy-pages@v4
 
 # Rebuild after project navigation corrections.
+
+# Rebuild after project directory and analytics revisions.
